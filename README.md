@@ -11,3 +11,4 @@ A simple Flask app that fetches live news and summarizes content.
 5. Click "Deploy"
 
 The app will be live with a free Railway domain!
+# smartworldnewsRailway
